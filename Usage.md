@@ -32,7 +32,7 @@ The number and label will be displayed:
 
 ![Gadget view](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/a5aa8a42-c28f-4841-a9df-3861f76d4b45)
 
-## Formula
+## Formula Example
 
 Here's an example of a more complex formula:
 
