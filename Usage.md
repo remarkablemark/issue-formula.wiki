@@ -28,7 +28,7 @@ Create a formula and click `Save`:
 
 ## View Gadget
 
-The number and label will be displayed:
+If the inputs are valid, the number and label will be displayed:
 
 ![Gadget view](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/a5aa8a42-c28f-4841-a9df-3861f76d4b45)
 
