@@ -31,3 +31,11 @@ Create a formula and click `Save`:
 The number and label will be displayed:
 
 ![Gadget view](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/a5aa8a42-c28f-4841-a9df-3861f76d4b45)
+
+## Formula
+
+Here's an example of a more complex formula:
+
+![Edit complex formula](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/3396a23d-2940-4a04-90a2-9dae2e6fcffe)
+
+![View complex formula](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/6d6d2555-d217-4b08-a579-0ac05669c3b4)
