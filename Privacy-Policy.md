@@ -31,7 +31,7 @@ Issue Formula does address anyone under the age of 21. Minors must obtain expres
 
 ## Changes to this Privacy Policy
 
-We may update Our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
 
 You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
 
