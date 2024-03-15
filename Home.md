@@ -20,3 +20,10 @@ Welcome to the <kbd>Issue Formula</kbd> wiki!
 ## Prototype
 
 - [StackBlitz](https://stackblitz.com/edit/issue-formula)
+
+## Resources
+
+- [Manage your apps](https://developer.atlassian.com/platform/forge/manage-your-apps/)
+- [Product bridge APIs](https://developer.atlassian.com/platform/forge/apis-reference/ui-api-bridge/bridge/)
+- [Atlassian design system](https://atlassian.design/components)
+
