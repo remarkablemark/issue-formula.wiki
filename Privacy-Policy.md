@@ -1,5 +1,5 @@
 > [!NOTE]
-> _Last updated: April 22, 2024_
+> _Last updated: April 23, 2024_
 
 This **Privacy Policy** describes our policies and procedures on the collection, use and disclosure of your information when you use the service and tells you about your privacy rights and how the law protects you.
 
@@ -44,6 +44,6 @@ Your continued use of `Issue Formula` constitutes your acceptance of any changes
 
 ## Contact Us
 
-If you have any questions about this **Privacy Policy**, you can contact us:
+If you have any questions about this **Privacy Policy**, you can contact us by:
 
-- by email: mark@remarkablemark.org
+- Email: mark@remarkablemark.org
