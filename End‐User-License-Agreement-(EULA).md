@@ -17,7 +17,7 @@ For the purposes of this End-User License Agreement:
 - "**Application**" means the software program provided by the Company downloaded by You through an Application Store's account to a Device, named `Issue Formula`.
 - "**Application Store**" means the digital distribution service operated and developed by Atlassian Corporation (Atlassian Marketplace) by which the Application has been downloaded to your Device.
 - "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to remarkablemark.
-- "**Content**" refers to content such as text, images, or other information that can be posted, uploaded, linked to or otherwise made available by You, regardless of the form of that content.
+- "**Content**" refers to content such as text or other information that can be posted, uploaded, linked to or otherwise made available by You, regardless of the form of that content.
 - "**Country**" refers to: USA.
 - "**Device**" means any device that can access the Application such as a computer, a cellphone or a digital tablet.
 - "**Family Sharing / Family Group**" permits You to share applications downloaded through the Application Store with other family members by allowing them to view and download each others' eligible Applications to their associated Devices.
