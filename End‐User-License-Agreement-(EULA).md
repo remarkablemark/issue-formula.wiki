@@ -24,6 +24,10 @@ For the purposes of this End-User License Agreement:
 - "**Third-Party Services**" means any services or content (including data, information, applications and other products services) provided by a third-party that may be displayed, included or made available by the Application.
 - "**You**" means the individual accessing or using the Application or the company, or other legal entity on behalf of which such individual is accessing or using the Application, as applicable.
 
+## The Application
+
+Issue Formula ("**Application**") is a piece of software created to calculate mathematical formulas with Jira issue data — and customized for desktop and mobile devices ("**Devices**"). It is used to view formulas in a Jira dashboard gadget.
+
 ## Acknowledgment
 
 By installing or using the Application, You are agreeing to be bound by the terms and conditions of this Agreement. If You do not agree to the terms of this Agreement, do not install or use the Application.
@@ -35,6 +39,12 @@ This Agreement is between You and the Company only and not with the Application 
 Since the Application can be accessed and used by other users via, for example, Family Sharing / Family Group or volume purchasing, the use of the Application by those users is expressly subject to this Agreement.
 
 The Application is licensed, not sold, to You by the Company for use strictly in accordance with the terms of this Agreement.
+
+## Technical Requirements
+
+You acknowledge that it is Your responsibility to confirm and determine that the app end-user device on which You intend to use the Licensed Application satisfies the technical specifications mentioned above.
+
+Licensor reserves the right to modify the technical specifications as it sees appropriate at any time.
 
 ## License
 
