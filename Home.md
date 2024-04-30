@@ -4,7 +4,7 @@
 
 ## Issue Formula
 
-Welcome to the <kbd>Issue Formula</kbd> wiki!
+<kbd>Issue Formula</kbd> is a [Jira dashboard gadget](https://developer.atlassian.com/platform/forge/manifest-reference/modules/jira-dashboard-gadget/) that calculates mathematical formulas with issue data.
 
 ## Version
 
