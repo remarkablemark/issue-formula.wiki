@@ -1,8 +1,7 @@
 > [!NOTE]
 > _Last updated: April 30, 2024_
 
-Please read this End-User License Agreement carefully before clicking the "I Agree" button, downloading or
-using `Issue Formula`.
+Please read this End-User License Agreement carefully before installing or using `Issue Formula`.
 
 ## Interpretation and Definitions
 
@@ -27,7 +26,7 @@ For the purposes of this End-User License Agreement:
 
 ## Acknowledgment
 
-By clicking the "I Agree" button, downloading or using the Application, You are agreeing to be bound by the terms and conditions of this Agreement. If You do not agree to the terms of this Agreement, do not click on the "I Agree" button, do not download or do not use the Application.
+By installing or using the Application, You are agreeing to be bound by the terms and conditions of this Agreement. If You do not agree to the terms of this Agreement, do not install or use the Application.
 
 This Agreement is a legal document between You and the Company and it governs your use of the Application made available to You by the Company.
 
