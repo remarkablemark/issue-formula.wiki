@@ -152,6 +152,6 @@ You may be subject to additional terms and conditions that apply when You use or
 
 ## Contact Us
 
-If you have any questions about this Agreement, you can contact us:
+If you have any questions about this Agreement, You can contact Us:
 
-- By sending us an email: mark@remarkablemark.org
+- By sending Us an email: mark@remarkablemark.org
