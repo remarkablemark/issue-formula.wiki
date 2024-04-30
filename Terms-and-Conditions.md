@@ -1,7 +1,7 @@
 > [!NOTE]
 > _Last updated: April 30, 2024_
 
-Please read these terms and conditions carefully before using Our Service.
+Please read these terms and conditions carefully before installing or using `Issue Formula`.
 
 ## Interpretation and Definitions
 
