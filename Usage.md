@@ -34,7 +34,7 @@ Fill the inputs:
 
 ![Fill Jira gadget variable inputs](https://github.com/user-attachments/assets/c7a45549-515e-4971-b6c4-116b2b9d845a)
 
-Create a formula:
+Click <kbd>+</kbd> to add a formula:
 
 ![Create Jira gadget formula](https://github.com/user-attachments/assets/cff86c1b-dfc4-488c-a783-efcf64ac31df)
 
@@ -42,7 +42,7 @@ Click <kbd>Save</kbd>.
 
 ## View Gadget
 
-If the inputs are valid, the number and label will be displayed:
+If the inputs are valid, the number and label will show:
 
 ![Jira gadget view](https://github.com/user-attachments/assets/25e86b89-6838-4371-808a-22189ffe15e4)
 
