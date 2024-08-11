@@ -56,4 +56,4 @@ Edit mode:
 
 View mode:
 
-![Complex formula view mode)](https://github.com/user-attachments/assets/72432c3c-0e47-40a6-8c3c-bfde8ea8b5a2)
+![Complex formula view mode](https://github.com/user-attachments/assets/8af0b962-cb5f-4fd7-9ab3-d26ebce15ced)
