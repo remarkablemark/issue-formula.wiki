@@ -1,41 +1,59 @@
 ## Add Gadget
 
-Edit a Jira dashboard and click `Add gadget`:
+Edit a Jira dashboard:
 
-![Add gadget](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/59f459da-7236-4f26-a8cf-06d651552d04)
+![Edit Jira dashboard](https://github.com/user-attachments/assets/9fc87954-ddcb-4fa3-81a6-1d363ccb9a90)
 
-Search for `Issue Formula` and click `Add`:
+Click <kbd>Add gadget</kbd>:
 
-![Add a gadget](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/3549e581-9874-4cda-9f85-d71f0059b603)
+![Add Jira gadget](https://github.com/user-attachments/assets/fcb6572a-2bb2-442a-8c3f-178d2fb15e84)
+
+Search for <kbd>Issue Formula</kbd>:
+
+![Search for Jira gadget](https://github.com/user-attachments/assets/754f36d9-bcc0-4caf-9626-ad12b82fe315)
+
+Click <kbd>Add</kbd>:
+
+![Add Issue Formula](https://github.com/user-attachments/assets/0b9255a4-2eb1-4134-b158-bf08ce00da22)
 
 ## Edit Gadget
 
-Click `...` > `Configure`:
+Click <kbd>...</kbd>:
 
-![Configure gadget](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/3a4e091d-0977-4cc3-a6a9-181da44314d7)
+![Jira gadget options](https://github.com/user-attachments/assets/88ade969-fd93-4a12-b584-4480a21309b7)
 
-Click `+` to add a variable:
+Click <kbd>Configure</kbd>:
 
-![Add variable](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/8ff790fe-a580-4f52-ae62-041aa3f47322)
+![Configure Jira gadget](https://github.com/user-attachments/assets/52d4710e-2568-495d-85d2-585c0d3d5bbe)
 
-Fill out the inputs:
+Click <kbd>+</kbd> to add a variable:
 
-![Fill out variable inputs](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/062cf3b7-2daf-440b-8fbc-781ce8b0fbc8)
+![Add Jira gadget variable](https://github.com/user-attachments/assets/66af0a85-05ef-4b2d-8918-dffb99f6c8d9)
 
-Create a formula and click `Save`:
+Fill the inputs:
 
-![Create formula](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/8ba444d1-816a-4267-ad4e-f9137ddc1661)
+![Fill Jira gadget variable inputs](https://github.com/user-attachments/assets/c7a45549-515e-4971-b6c4-116b2b9d845a)
+
+Create a formula:
+
+![Create Jira gadget formula](https://github.com/user-attachments/assets/cff86c1b-dfc4-488c-a783-efcf64ac31df)
+
+Click <kbd>Save</kbd>.
 
 ## View Gadget
 
 If the inputs are valid, the number and label will be displayed:
 
-![Gadget view](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/a5aa8a42-c28f-4841-a9df-3861f76d4b45)
+![Jira gadget view](https://github.com/user-attachments/assets/25e86b89-6838-4371-808a-22189ffe15e4)
 
 ## Formula Example
 
-Here's an example of a more complex formula:
+Here's an example of a complex formula.
 
-![Edit complex formula](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/3396a23d-2940-4a04-90a2-9dae2e6fcffe)
+Edit mode:
 
-![View complex formula](https://github.com/remarkablemark/jira-dashboard-gadget-issue-formula/assets/10594555/6d6d2555-d217-4b08-a579-0ac05669c3b4)
+![Complex formula edit mode](https://github.com/user-attachments/assets/f8dcbf7e-79f5-495c-9051-b93b585e6da5)
+
+View mode:
+
+![Complex formula view mode)](https://github.com/user-attachments/assets/72432c3c-0e47-40a6-8c3c-bfde8ea8b5a2)
