@@ -1,6 +1,6 @@
 ## Add Gadget
 
-Edit a Jira dashboard:
+Go to your Jira dashboard and press <kbd>Edit</kbd>:
 
 ![Edit Jira dashboard](https://github.com/user-attachments/assets/9db3df9a-9165-4bf4-829b-b6a8275c9d49)
 
