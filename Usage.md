@@ -2,43 +2,43 @@
 
 Edit a Jira dashboard:
 
-![Edit Jira dashboard](https://github.com/user-attachments/assets/9fc87954-ddcb-4fa3-81a6-1d363ccb9a90)
+![Edit Jira dashboard](https://github.com/user-attachments/assets/9db3df9a-9165-4bf4-829b-b6a8275c9d49)
 
-Click <kbd>Add gadget</kbd>:
+Press <kbd>Add gadget</kbd>:
 
-![Add Jira gadget](https://github.com/user-attachments/assets/fcb6572a-2bb2-442a-8c3f-178d2fb15e84)
+![Add Jira gadget](https://github.com/user-attachments/assets/ec22093a-4a26-4652-8a66-b0f1bb515adf)
 
 Search for <kbd>Issue Formula</kbd>:
 
-![Search for Jira gadget](https://github.com/user-attachments/assets/754f36d9-bcc0-4caf-9626-ad12b82fe315)
+![Search for Jira gadget](https://github.com/user-attachments/assets/c28a8716-adb4-4236-8ed1-47da4ca644fb)
 
-Click <kbd>Add</kbd>:
+Press <kbd>Add</kbd>:
 
-![Add Issue Formula](https://github.com/user-attachments/assets/0b9255a4-2eb1-4134-b158-bf08ce00da22)
+![Add Issue Formula](https://github.com/user-attachments/assets/2a86f2d5-01bb-4bef-bf23-33e00c0eb8b9)
 
 ## Edit Gadget
 
-Click <kbd>...</kbd>:
+Press <kbd>...</kbd>:
 
-![Jira gadget options](https://github.com/user-attachments/assets/88ade969-fd93-4a12-b584-4480a21309b7)
+![Jira gadget options](https://github.com/user-attachments/assets/4a66cdf6-c1b0-4b72-a19d-60dfc07e37d5)
 
-Click <kbd>Configure</kbd>:
+Press <kbd>Configure</kbd>:
 
-![Configure Jira gadget](https://github.com/user-attachments/assets/52d4710e-2568-495d-85d2-585c0d3d5bbe)
+![Configure Jira gadget](https://github.com/user-attachments/assets/7a2f291a-4043-4de3-b67d-bc8e09e77b4e)
 
-Click <kbd>+</kbd> to add a variable:
+Press <kbd>+</kbd> to add a variable:
 
-![Add Jira gadget variable](https://github.com/user-attachments/assets/66af0a85-05ef-4b2d-8918-dffb99f6c8d9)
+![Create variable](https://github.com/user-attachments/assets/0faa13a7-c9b7-4b51-a879-1a2181b1806e)
 
 Fill the inputs:
 
-![Fill Jira gadget variable inputs](https://github.com/user-attachments/assets/c7a45549-515e-4971-b6c4-116b2b9d845a)
+![Fill variable inputs](https://github.com/user-attachments/assets/32d0ac79-5db6-4a57-9ad9-c367254b2466)
 
-Click <kbd>+</kbd> to add a formula:
+Press <kbd>+</kbd> to add a formula:
 
-![Create Jira gadget formula](https://github.com/user-attachments/assets/cff86c1b-dfc4-488c-a783-efcf64ac31df)
+![Create formula](https://github.com/user-attachments/assets/aae8434e-2d9a-43cf-8b45-610e7f5d5a1f)
 
-Click <kbd>Save</kbd>.
+Press <kbd>Save</kbd>.
 
 ## View Gadget
 
