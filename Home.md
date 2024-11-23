@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/remarkablemark/jira-dashboard-gadget-issue-formula/master/icon.svg" alt="Issue Formula" width="65">
+  <img src="https://raw.githubusercontent.com/remarkablemark/issue-formula/master/icon.svg" alt="Issue Formula" width="65">
 </p>
 
 ## Issue Formula
@@ -10,7 +10,7 @@
 
 ## Version
 
-![release](https://img.shields.io/github/v/release/remarkablemark/jira-dashboard-gadget-issue-formula)
+![release](https://img.shields.io/github/v/release/remarkablemark/issue-formula)
 
 ## Stack
 
